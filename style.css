@@ -1,0 +1,237 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Libertinus+Serif+Display&family=Lobster&display=swap');
+
+
+ * {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+
+}
+:root {
+    --color-primary:#ec412e  ;
+    --color-bg:#f1f1f1;
+    --color-text:#1c1b1b;
+    --color-white:#ffffff;
+    --color-bg-light:#f6f6f6;
+    --color-text-light:rgba(121, 121, 121, 0.8);
+
+}
+
+ body { 
+
+   min-height: 100vh;
+   background-image: linear-gradient(to bottom, var(--color-bg-light), var(--color-bg));
+   color: #1c1b1b;
+   line-height: 1.5;
+   font-family: "Fira Sans", sans-serif 'Franklin Gothic Medium', 'Arial Narrow', Arial;
+   font-weight: 400;
+   font-style: normal;
+}
+
+ .container{
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: var(--color-bg-light);
+    box-shadow: 0 15px 10px rgba(0,0,0, 0.1);
+    min-height: 100vh;
+}
+/*    HEADER    */
+ .header {
+    background-color:#0d8d8b;
+    color: var(--color-white);
+    padding: 12px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+ .header-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ .header-title{
+     font-size: 1.1rem;
+    font-weight: 600;
+}
+
+ .header-actions{
+    display: flex;
+    gap: 12px;
+}
+
+ .search-btn, .cart-btn {
+    background: none;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 8px;
+    position: relative;
+}
+
+ .search-btn i , .cart-btn i {
+    font-size: 1.5rem;
+}
+
+.search-btn :hover, .cart-btn:hover {
+    background-color: rgba(46, 45, 45,0.5);
+    
+}
+.cart-badge{
+    position:absolute ;
+    background-color:var(--color-primary);
+    color: #ffffff;
+    padding: 2px 5px;
+    border-radius: 100%;
+    font-size: 0.7rem;
+    top: 2px;
+    right: 2px;
+    text-align: center;
+    min-width: 18px;
+    font-weight: 600;
+}
+/*    ******  - INDICA O FIM DO HEADER...*/
+ 
+    /*    CATEGORIAS  */
+.categories {
+   display: flex;
+   gap: 8px;
+   padding: 20px;
+   overflow-x: auto;
+   scrollbar-width: none;
+   -ms-overflow-style: none;
+}
+
+.category-btn  {
+   background: none;
+   border: none;
+   padding: 12px 20px;
+   background-color: var(--color-bg-light);
+   color: var(--color-text-light);
+   border-radius: 25px;
+   white-space: nowrap;
+   font-weight: 600;
+   cursor: pointer;
+}
+.category-btn.active {
+    background-color: var(--color-primary);
+    color:var(--color-white);
+}
+
+.category-section {
+  padding: 0 20px;
+}
+
+.category-title {
+   font-size: 1.4rem;
+   color: var(--color-text-light);
+   font-weight: 500;
+   padding-bottom: 4px;
+   border-bottom: 1px solid var(--color-bg);
+   margin-bottom: 8px;
+}
+
+.category-list{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+
+}
+/*    ITENS    */
+.item {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    border-radius: 16px;
+    background-color: var(--color-white);
+    padding: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0, 0.08);
+    transition: all 0.2s linear;
+}
+
+.item:hover {
+   box-shadow: 0 4px 16px rgba(0,0,0, 0.1);
+   transform: translateY(-2px);
+}
+
+.item-image{
+   width: 80px;
+   height: 80px;
+   border-radius: 12px;
+   object-fit: cover;
+   flex-shrink: 0;
+}
+
+.item-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.item-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.item-header h3{
+   flex: 1;
+   font-size: 1.2rem;
+   color: var(--color-text);
+}
+
+.item-rating {
+   display: flex;
+   align-items:center ;
+   gap: 4px;
+   font-size: 0.8rem;
+   color: var(--color-text-light);
+}
+
+.favorite-btn {
+    background: none;
+    border: none;
+    color: var(--color-primary);
+    padding: 4px;
+    font-size: 1.2rem;
+}
+
+.item-description {
+    color: var(--color-text-light);
+    font-size: 0.8rem;
+    line-height: 1.3;
+}
+
+.item-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.item-price {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.item-price span {
+  font-size: 0.8rem;
+  color: var(--color-text-light);
+
+}
+
+.order-btn {
+  background: none;
+  border: none;
+  background-color: var(--color-primary);
+  padding: 4px 12px;
+  border-radius: 16px;
+  color:var(--color-white);
+  font-size: 0.9rem;
+}
+
